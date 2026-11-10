@@ -1,160 +1,160 @@
 [[Lz4]]
 arch = "aarch64"
-git-tree-sha1 = "6dbc91697c397b43a73d286a711c42a755352abe"
+git-tree-sha1 = "a991eb2afa0eaf1187b84da2ba2c6eef4f880e1c"
 os = "macos"
 
     [[Lz4.download]]
-    sha256 = "53c8dc56e65debdfc2d84962ff2b16ed80d1effd2ce2b5aed64665863bbea9c8"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "53abdbaafe46c5f5d1120e2f59e3329079b32854abc62b6af850cf62db45619a"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.aarch64-apple-darwin.tar.gz"
 [[Lz4]]
 arch = "aarch64"
-git-tree-sha1 = "20db6d4b77367557dcebc753e0a53c789f618161"
+git-tree-sha1 = "6bb6fa4ae970eedd9b8b2f7c03043fda12ed0bf7"
 libc = "glibc"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "eebbb06a2e64db9dd9ac4283d3e7d1509ed6f9887a59c541c3a5b16eecd06ded"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "038c46940ea418a753c196fc8303fae758aff72c3545cd5637b58afacb2e603f"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.aarch64-linux-gnu.tar.gz"
 [[Lz4]]
 arch = "aarch64"
-git-tree-sha1 = "a172821a50838a92228c79cff5146549038906f0"
+git-tree-sha1 = "47fb1e1ecd1522e803dd03a3704432513eee3d0c"
 libc = "musl"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "f2ed6848e88837eecfd51748914dd12ba4895c988d8408eefce6fd6f166f0a58"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.aarch64-linux-musl.tar.gz"
+    sha256 = "9797794ba6dde724b5f1f8f4d20b4cc69874d1dc7c34b12c5197fd46e987a886"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.aarch64-linux-musl.tar.gz"
 [[Lz4]]
 arch = "aarch64"
-git-tree-sha1 = "655dd5900553a4f402a50ee900e3fbdc4f021a73"
+git-tree-sha1 = "201876680312330a481d370774b1a1a8e456ca47"
 os = "freebsd"
 
     [[Lz4.download]]
-    sha256 = "822773014bdebb512e4a970ed360bb3db3a9e7e58d6d48b795109455ad740be1"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "f6f88f7a9c97388eb2c8b66e4c4e7f2a88c04753aed2af40ac68fae95199a2df"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.aarch64-unknown-freebsd.tar.gz"
 [[Lz4]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "e290ea9f2f323644805987ab0a31b77ccb0890aa"
+git-tree-sha1 = "06f063f43cb8d0132018f4cb5101445eeccd6b98"
 libc = "glibc"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "ff6c1c73c49a440f8ad00e901e27a087ff18ccf8d21f9c59e2e80bd0abba13df"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "0aec0bfbb4652a7de1882af930bed3ac44e000b3ab09f5bbecce5247ddbdbf32"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.armv6l-linux-gnueabihf.tar.gz"
 [[Lz4]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "6085f4f897d432be7cad392a3cce764087ef669a"
+git-tree-sha1 = "8cdea3827efc692df6eb50ce8c7bf227ade564f2"
 libc = "musl"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "b9eb3f6a93fe3fae71d4702c5219b36a7768b958f99191899386417d8109b12b"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "18e9ece9a694eceba61364bf02056b2a0e0d8cf6a0371a13d3e8577df8f02837"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.armv6l-linux-musleabihf.tar.gz"
 [[Lz4]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "11e120b35bafd98bec80f8adcc0a16cc4d0b6845"
+git-tree-sha1 = "bc16084721e983771169e465aa49123c0a9b7018"
 libc = "glibc"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "070c3b12056ceffc6ca6a6f334939303d14b1b8c893ed450f4adfbf859ef4790"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "1eb14d1fe4859a3456533e091010c1725901ce6bedce2404568d2002485069bf"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.armv7l-linux-gnueabihf.tar.gz"
 [[Lz4]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "32481e30f08a21239907630a065f09632344a498"
+git-tree-sha1 = "40fb337c9c8716e1994c0bf8b7d2a5de8139fc81"
 libc = "musl"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "9f237150f8c65d1e80cfc02f0ffad06f32189d853732dfe8a1001a747671045f"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "be6b1424d614192ad421cbcc365f3481f8875c5e404bb4c9c5864fa9e0235564"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.armv7l-linux-musleabihf.tar.gz"
 [[Lz4]]
 arch = "i686"
-git-tree-sha1 = "a2bd92fc71f114589d0cd808566d19f0563ed837"
+git-tree-sha1 = "52d4ae55df8b94cf4f7bf95333b6729cbf50617d"
 libc = "glibc"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "83c04bcc5c18cca6616a82ee920f92ba3f9904a8c819c8d2d3d5ba8ea2bd55b8"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.i686-linux-gnu.tar.gz"
+    sha256 = "73f0b8b4fc61d531840e3f59f1fb371019883ada3f791d61945f130d7e0d96f6"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.i686-linux-gnu.tar.gz"
 [[Lz4]]
 arch = "i686"
-git-tree-sha1 = "a3f54293bd0aec64723b5b4649b646d3f4e03819"
+git-tree-sha1 = "fcca3c24a28e6a7cf73aa36e11d245dba31ec3ba"
 libc = "musl"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "d3110702171b17af6817a43d9b763cad409528aea7864151b09d28965699fdf4"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.i686-linux-musl.tar.gz"
+    sha256 = "2c13d55dee631f3ae92cda3753a10ee5efd30ae0250bb620b977b20681bef563"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.i686-linux-musl.tar.gz"
 [[Lz4]]
 arch = "i686"
-git-tree-sha1 = "7b9c4c8b47d55ca6d9354145e9a9a1b6eebe77ed"
+git-tree-sha1 = "9bd79cf5fc1f2cdaaa73d05f2513ef9810d16c7a"
 os = "windows"
 
     [[Lz4.download]]
-    sha256 = "d0b3db8ec496ffe7f715491a47c2c2433c80bd810d0bcea19f7fcbd242eee3de"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.i686-w64-mingw32.tar.gz"
+    sha256 = "90037af9398e9a499e9f2ba88ea1869fe9918a41ed4ed4361d6606dd1de1c344"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.i686-w64-mingw32.tar.gz"
 [[Lz4]]
 arch = "powerpc64le"
-git-tree-sha1 = "4b8c2a9b868ab8524e081c0a0e079766feee9e1e"
+git-tree-sha1 = "14e730f9bce5166c4d15403b48c9c18a8e4ace7f"
 libc = "glibc"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "981eb9c34ed277beab823a3bd64cbe5044aad42b1017bd0ec7a1662fa5e33d31"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "99a3d92d07c26839030818f8197dca6f579850e67bf8368a20794d2bfd907f59"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.powerpc64le-linux-gnu.tar.gz"
 [[Lz4]]
 arch = "riscv64"
-git-tree-sha1 = "71bcccfcec627faa6585885f7046fa79ee14d6f2"
+git-tree-sha1 = "0dfd4ded3f91ac5bc38ed5f56f9e20bd510c111b"
 libc = "glibc"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "481934aba774b9fa8efc4d422ab4866cad2a9fde5d18acf373d5417339c03632"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "759150ca22a1719c41bc499ae5035704533f03db4539ff1d6794687f69884d11"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.riscv64-linux-gnu.tar.gz"
 [[Lz4]]
 arch = "x86_64"
-git-tree-sha1 = "631c763748248b3451fffa119a6feecf7840c80f"
+git-tree-sha1 = "6f86570b65eb26ff0151ed0f67bf2b50e02acc2a"
 os = "macos"
 
     [[Lz4.download]]
-    sha256 = "8c8843ce0fe7cc83e37f0a2e0d1c247c85549036b9a1be9e05f70dbeffa63996"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "47043a93c2fa69b8b3d9e8ff3e95053051c45213ac50a298c3205ef1614430ae"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.x86_64-apple-darwin.tar.gz"
 [[Lz4]]
 arch = "x86_64"
-git-tree-sha1 = "a1148dd664b4cc4b79dadf557ea1cffe52718cbb"
+git-tree-sha1 = "768299d2d9fd2e33466b306bd5cb54a19d2c6be6"
 libc = "glibc"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "76d6deb46380a7f892f904f3b1feb37b1a16ab5b5400eaa2e09005998b9ae0fb"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "5417c3d7aedbc219f0b97e92115d07c395eab15cca46cfc24daf64fabb52a411"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.x86_64-linux-gnu.tar.gz"
 [[Lz4]]
 arch = "x86_64"
-git-tree-sha1 = "7833e55056eb791bf8e382170324cdc0e9d2246f"
+git-tree-sha1 = "9994de904191766e2f852fbf0e29d9a3ddd00369"
 libc = "musl"
 os = "linux"
 
     [[Lz4.download]]
-    sha256 = "993cd930d487274a8fa911184f27e661d091214fb3fea59fdcb97c51eb1dd5a5"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.x86_64-linux-musl.tar.gz"
+    sha256 = "c54c51dcda3e973a2df426281cbc9044e14380896c4b1265512b9b3c2faa92bf"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.x86_64-linux-musl.tar.gz"
 [[Lz4]]
 arch = "x86_64"
-git-tree-sha1 = "9ff9aeb747f65f4b6777b996d0ef68bef3da52c7"
+git-tree-sha1 = "318c3e10a7413a15cf3fed2e0a1db0a29614eca9"
 os = "freebsd"
 
     [[Lz4.download]]
-    sha256 = "623c66630bfb4a7ebcf84c6dc377ad6cab13c105458338d52e1081cc89e920fa"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "907633a0aa8fb1fe2b4502ba89bd13bfc425fa6eb3549ac3e85ad3017c77a117"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.x86_64-unknown-freebsd.tar.gz"
 [[Lz4]]
 arch = "x86_64"
-git-tree-sha1 = "c866b12817a900f0e1aba63576c76303d5c9a381"
+git-tree-sha1 = "3021fd8c834b92183c3b10465e3e8ac12d046739"
 os = "windows"
 
     [[Lz4.download]]
-    sha256 = "96cd3584e1e13a50ed12ea6663d8fc0fcabafb233d4952eba629ebe11e16cf30"
-    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.0+0/Lz4.v1.11.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "b0f01a42ddfbfa05baa4694b176ae97175db384fc465bd7f2527c6040b56aa66"
+    url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.11.1+0/Lz4.v1.11.1.x86_64-w64-mingw32.tar.gz"

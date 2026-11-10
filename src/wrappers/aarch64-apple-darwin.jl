@@ -11,7 +11,7 @@ function __init__()
     JLLWrappers.@generate_init_header()
     JLLWrappers.@init_library_product(
         liblz4,
-        "lib/liblz4.1.11.0.dylib",
+        "lib/liblz4.1.11.1.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
