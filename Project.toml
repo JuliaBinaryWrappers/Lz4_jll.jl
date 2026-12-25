@@ -1,14 +1,12 @@
-version = "1.11.1+0"
+version = "1.12.0"
 name = "Lz4_jll"
 uuid = "5ced341a-0733-55b8-9ab6-a4889d929147"
 
 [deps]
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
-JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+LazyJLLWrappers = "21706172-204c-4d4f-5420-656854206f44"
 Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
 
 [compat]
-Libdl = "< 0.0.1, 1"
 julia = "1.6"
-JLLWrappers = "1.7.0"
-Artifacts = "< 0.0.1, 1"
+LazyJLLWrappers = "1.2.7"

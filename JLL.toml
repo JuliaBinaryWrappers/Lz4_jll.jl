@@ -1,0 +1,1140 @@
+version = "1.12.0"
+format_version = "1.0"
+name = "Lz4"
+julia_compat = "1.6"
+platform_augmentation_code = ""
+
+[[builds]]
+name = "Lz4"
+platform = "x86_64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:f165fbc49495eee8eea79952e440c9421ca107ca"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:72296f3e499ebd280dfec92d217f146980d0c0c96b66c98e3f916a4b69a49f88"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.x86_64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c", "pthread", "rt"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:cce7f126f41d51832cd1d88d6e87b94a3db0062d"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:ad42bd2a7fb0d7c3dc37af1ebda066c5b8187e26a0ac4938c3197546acb50182"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.x86_64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:58683b6e9ea9685a2f18a4821b163e9bee5d4de8"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:aa22d66394d2324e0c65b7d1c16f23b3f8ad72235a6f97d86287b6b623917235"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.x86_64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "i686-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:e24eff621216e5e7765e9f1de8d464f026609a49"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:75bb9a35ff1db7c84348bddbd850464436cff3122cc36b8fb00118bc9e1398ca"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.i686-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c", "pthread", "rt"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:d2396d0dc2c2e275ed147aa092040edd9e707e55"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:8a70205af829f467168d9609080532b1b839624799424d7d81512df9f18678b5"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.i686-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:757cb2f887acd979c5d5bada90d9cda8e448319f"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:5877629b05de1cb7cd3c48c882588378f03753ece9cc0e047881480805cd8a94"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.i686-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "aarch64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:b5d8b2005b9de9a5afe9f632c5c5cfc133eea80f"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:184a5934a5072a2aad8ad26ddceb0361e18e6b5c88da936c1222f5a54d4204ec"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.aarch64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:cbf3c6d8583a0fd8c33909e1008b8f03ee406b82"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:562119dfab7cf111e9802f7c5a0f7d04da8ad69935625371c588cd14f0fadd8c"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.aarch64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:d18ffc9f587e0b2cde4390393a76f4595acafc5a"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:1690e4f84e63a5ec3617311208821b6699be5a8abb714ee3355736d1cd162572"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.aarch64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "armv6l-linux-gnueabihf"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:61154f469ba703ee4561eb77219870bac4dc8b66"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:85b13ac5152475ef9dfa1ff38684636a612d75b4f2a1a53b579086f54b51ecdb"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:af2dba8006c9721a4331ce000ab43fff04655f1f"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:5562af8851d1238c8b214dc1250940d3070b91da80e3fb9628d2ab5cdb8fe891"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:6a293fa0e4ed5ad82b087a24f7c61e53757627e9"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:cc9f397e738ee48efc16ea00baa1e075f8929a93f7e1a2545d15f90bb275d320"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "armv7l-linux-gnueabihf"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:8175d150565ec04f55e49241065dbbb45bbd5230"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:b58393531a36dce5a94b0b12699ead1e64d465565654ede3ec154c13eef65268"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:ce92381be99511fc9c841b9b9360172b90d0450b"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:35ca5b1de27799ee9094089511f7c05bea5332e6202b07f341f422afb6cc8daf"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:1463a87d057f7f0f29ca43d0c5d02f610f07347e"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:9ccdb54cbe166e483e4c9e70b34eba9c13d9060a7da075a1aad3ea4a200fbe09"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "powerpc64le-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:ff6b5fa9480cc9ec1520d284b84b0a2bb5ee5031"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:94a48c5e996d29558f9c7b979054cbd5d39e6dd29f737273ebc14aa3d00bcffe"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.powerpc64le-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:432f167011765f95a26009eccd90925a39228a9a"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:f01b5bcd3930576731e3be325e8e9c5714fbddd46694567c2ddb668cd3d6bcd9"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.powerpc64le-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:c3f76dd9e36c0d606ea8bbcc46a94165991d0d5a"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:40363b0589eb1c385ae4933c5a4fd27508f9393f57190b85f949520e4a895b73"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.powerpc64le-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "riscv64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:f50b535b2b3ba584019a1280b2ecb45bb915832b"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:5b716b6e0c261ae9588df6c6092b50666b035e069ce36493c28ef2a844d3548b"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.riscv64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:3ceeb7c44b25d382737e466a5bb003006fc9c946"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:01a06049ca152a2c7f532c785188a7d7ee295c2f3085d6538c041ab56ba3208c"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.riscv64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:23f93d8418d0f3feaf7f22939436245731e44197"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:5691569c7c865601b0e60407e1d5d7606def3ba69cb9c0c63f6ea3d75923e044"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.riscv64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "x86_64-linux-musl"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:7e803a763edf252118cb12ae4a1f8dc26ad57ed7"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:505415832f0b20204b31a7ddebfdfbfb0fefe1123909371d6b72e4d5bcd704bd"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.x86_64-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:96a1067aa6144c36ac14688c76556447a0aa94df"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:e69d20a6572917eb1569b05753ca5a2e6db7991bc46f54f282fde9c19384d7e9"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.x86_64-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:b05f254a33e9fc7f9e2a82f9c626a94e6d20eef4"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:3dc4789ed93355897077c292ea2cc5ffbb7a12dc24f69df6932ecb05531cc654"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.x86_64-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "i686-linux-musl"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:84c568b05245e709ad0f231b7d3275852bbe9eb3"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:3ddd5d35bdc6ae55176a8146aecd059a5ce370023f1af0a4cf3d161971f2471f"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.i686-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:1077b0492bd322f3157570c6212d2fc7db574abf"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:6f3737897201615e722145e757ba394875d3647dd05bcc78e356c0077ba7c6ac"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.i686-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:16bf9c2b9000aeae14179688af32096ab7366cbb"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:82e00b543daabecc2bb058eb9aa0b5288b2c1db1ca54f2000e9fa71cc8391b95"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.i686-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "aarch64-linux-musl"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:feeaee8dc194c4524631d24b2c809ed8cfbae90d"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:66ecde91c5b3d35b3917eb7db34dde90c4c01483b557ce9ad36cc7ad7326d63a"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.aarch64-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:27153e1c61576bde7426382ad1811162c1a15386"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:e0ddcb54220aaa36effe9f107abe9cbad210082e48cc591e73ab0aa7839c3b42"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.aarch64-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:da724f42710421adbecbe384a165c099a57b6e44"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:2aa35075610a3885f987aaab996c4271375dd6f3b9db095d882965122e7744af"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.aarch64-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "armv6l-linux-musleabihf"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:806198e0cf1ae86b46a58bd1932505d3eaea4e67"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:1171ac72a4794d2dff718f5d4af0cf705eeebb5d6974de94bcec09a47719d644"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.armv6l-linux-musleabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:ec0cb61d9b64108830676ab8a1120ab29ac2b757"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:4cb953375ae51f41ec6310f1a7cf1cd383d512d56e29b83068d22e184359eac0"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.armv6l-linux-musleabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:f15d1d601b45e99687bc7f187caf1073d4066253"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:49e677b6d9b34b1626eacce2e935cbcd33f545d5cd2ff209d6004f15937968c8"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.armv6l-linux-musleabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "armv7l-linux-musleabihf"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:1f914fa275a0acded649777bab0cd0f56d011a09"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:83dc8f575936ad3937e5f2a88e320c60d0d19cad278efa1c9ff7ae051c340e0e"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.armv7l-linux-musleabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:5a74f24e76ac72e2343977ee287ab3d40d8a63d2"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:5998a6493ea2882d015c0d8de0467d5b9149fed1430d61591fa4d19174e4e518"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.armv7l-linux-musleabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:b1c038f9d8f473927cd2fdfbb85fcd146aae8989"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:2525cd87d89ef6ab8a0eaaa0b6b850d36cfadb4551cc291bc095297adb2fd165"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.armv7l-linux-musleabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "x86_64-w64-mingw32"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:d6f183cd77e198df9bf7c94b24d422c7d3131cc0"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:6472181af10c5db4be95da5857137d7f1da75265f279e8989511df2c57936030"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.x86_64-w64-mingw32.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4.exe"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c.exe"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat.exe"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4.exe"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "bin/msys-lz4-1.dll"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "msys-lz4-1.dll"
+    system_deps = ["kernel32", "msvcrt"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:674fd9913fa06363116ec779894632e45fa4c065"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:9aaec177a72115e7067ac07340e32f8ed44c967551d6711ee1d0190cd20c65cc"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.x86_64-w64-mingw32.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:1c337a856c829f95ca7d56a9e71d50b981b1695e"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:379bf6a6f02acc1b9bd5dc4c1c2527c7185781da1c7e7b722dae020f0374002c"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.x86_64-w64-mingw32.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "i686-w64-mingw32"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:555fb6f6a8edda44d8c2a4d739ede3e4f558c782"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:b4b906ba9f998c524ccf407418f389ffc8d0c2ab4c5e74c484be25153efe7ee0"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.i686-w64-mingw32.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4.exe"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c.exe"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat.exe"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4.exe"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "bin/msys-lz4-1.dll"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "msys-lz4-1.dll"
+    system_deps = ["kernel32", "msvcrt"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:6ce07c11e629873412bfe77ab9410389bd030368"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:9ecfbe74ce2261ba1805bdde5b7257ec17c7873fff8e46ca52923b392dbb6ffc"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.i686-w64-mingw32.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:06a9aa3bad3ff5e3b4fc75cbd24af7f734ea5dc8"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:9790bccd60598fb8c48b3acf2e5aa4537b2288011a5d119e8097339414363aa1"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.i686-w64-mingw32.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "x86_64-apple-darwin14"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:c1691603f444cf9140ccf5ac6638d96e4501c4cd"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:d104fecc12f0e42f9b206ab380f83d58b41c7674203d74a1b0dbb15b04de113d"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.x86_64-apple-darwin14.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.1.12.0.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "@rpath/liblz4.1.dylib"
+    system_deps = ["System"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:52481024acb78d3a7a606558e56a8f35271c2597"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:b83e834e4aa4d20124da7f044a005360fa6d09f1ee0a6a1f3690e8e6749f1038"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.x86_64-apple-darwin14.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:18571dc51fd15f7fed2ecf6a828cc47887c5c844"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:9dad1e9110288d2bdac5eda7561b1763dca20f3c7cdbdb22ab9b8ee9f1364a8f"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.x86_64-apple-darwin14.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "aarch64-apple-darwin20"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:5c66784b28d12a4666a67969306b60c9de3c4319"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:368be6c77467a070ab227ae35f158052bf6de1b922a6b17b88c5b945e4c7d056"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.aarch64-apple-darwin20.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.1.12.0.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "@rpath/liblz4.1.dylib"
+    system_deps = ["System"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:f3638f8eaf5d3dd8e3c87e007a03dd3bad7ea8f8"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:05ddf46f187e30e83cd8a214ad85ab4e36d27903c196f092d49e55da00ebf74e"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.aarch64-apple-darwin20.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:5f19cba5546499e1ceac952a3c6b79d6cbdbcb42"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:c4c4fd761861c93db261db7c19e0948e199c00bab89f56d04feff0c8d197c323"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.aarch64-apple-darwin20.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "x86_64-unknown-freebsd14.1"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:380ade24c750a5f2b2b0bbcf10e21783075a3c94"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:296124f66d5a7fb821cd52618f8a682175e57f7dec86181c43cf2c18d6cfd59d"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c", "thr"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:446f0e390386987d768e7ee83a56b2adb368e3a0"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:487ef4968a8fb04d3efe16b37124fe8f6ee343a77a297870f5337e2766f2e98e"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:4be8ac50559aa36a3d8bb5eec6d0ecdb54979915"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:76c9da0e44348caf7fc0df80928589682cdfbe9d1fabcbe8efa4bb0185f43418"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
+[[builds]]
+name = "Lz4"
+platform = "aarch64-unknown-freebsd14.1"
+deps = []
+lazy = "false"
+src_version = "1.12.0"
+
+    [builds.artifact]
+    treehash = "sha1:3508db319ed0331477edb9b5e9355759e0f2b1e4"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:11a4ef23b98b23eef368587b26a1220590fa4e8cbac1265a5ed93ea7b30c7716"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4.v1.12.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE"
+    license_text = """This repository uses 2 different licenses :\n- all files in the `lib` directory use a BSD 2-Clause license\n- all other files use a GPL-2.0-or-later license, unless explicitly stated otherwise\n\nRelevant license is reminded at the top of each source file,\nand with presence of COPYING or LICENSE file in associated directories.\n\nThis model is selected to emphasize that\nfiles in the `lib` directory are designed to be included into 3rd party applications,\nwhile all other files, in `programs`, `tests` or `examples`,\nare intended to be used \"as is\", as part of their intended scenarios,\nwith no intention to support 3rd party integration use cases.\n"""
+
+    [[builds.products]]
+    path = "bin/lz4"
+    type = "executable"
+    name = "lz4"
+    [[builds.products]]
+    path = "bin/lz4c"
+    type = "executable"
+    name = "lz4c"
+    [[builds.products]]
+    path = "bin/lz4cat"
+    type = "executable"
+    name = "lz4cat"
+    [[builds.products]]
+    path = "bin/unlz4"
+    type = "executable"
+    name = "unlz4"
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/liblz4.so.1.12.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "liblz4"
+    soname = "liblz4.so.1"
+    system_deps = ["c", "thr"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:046c46642ff0fd46ee6eac994893263a923c0b57"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:e05e14aa75f4d60953f39263945995eb5abdb914d6b2cc3436c47a9a9e4a4468"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-extract_log.v1.12.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:f9e3ad6f4f1feb19ad240dccf9c804de3efa44a3"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:cd5c0c793a4ec78197d2c4bbdc8cff7762f90588513eae0abcb06380e7db6c8e"
+        url = "https://github.com/JuliaBinaryWrappers/Lz4_jll.jl/releases/download/Lz4-v1.12.0/Lz4-build_log.v1.12.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:36f36d0f3e59668936da3d2b3a48e85cd1613062"
+    url = "https://github.com/lz4/lz4.git"
+
+    [builds.callback_defs]
